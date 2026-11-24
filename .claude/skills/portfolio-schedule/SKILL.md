@@ -23,6 +23,14 @@ Ootto (its subscription is not needed): only Claude, GitHub and Metricool (free 
 - Default cadence: Mon/Wed/Fri at 10:00 plus Sundays at 10:00 (best hour from `getBestTimeToPostByNetwork`;
   re-check each month). 3/week + 4 Sundays ≈ 16 posts in a month, which fits the 20 limit (November 2026 =
   16 scheduled). A month with 5 Sundays or 5 Mon/Wed/Fri weeks can exceed 20: trim the plan.
+- **Datos de rendimiento (2026-11-24, `getBestTimeToPostByNetwork` + analíticas de reels de noviembre)**: el
+  mejor momento es 10:00 de miércoles a viernes (≈6.300–6.700), luego lunes 10:00 (≈5.500); los martes rinde
+  mejor 18:00 (≈4.800). Sábado y domingo rinden menos de la mitad. Ganchos de dolor concreto ("¿Todavía cargás
+  todo en una planilla, a mano?", "3 señales…") dieron más vistas; los casos con captura real (hospital)
+  retuvieron mejor. Muestras chicas (decenas de vistas): tomarlo como tendencia. Diciembre 2026 se planificó
+  con 10:00 (lun/mié/jue/vie) y 18:00 (mar), 20 posts, sin feriados (24, 25 y 31); ver
+  `proyectos/calendario-diciembre-2026.md`.
+- Los captions con "Comentá PALABRA" solo se usan si hay una respuesta automática que cumpla lo prometido.
 
 ## Flow
 1. **Plan**: pick which projects and in what order; list free dates with `getScheduledPosts`.
@@ -35,7 +43,7 @@ Ootto (its subscription is not needed): only Claude, GitHub and Metricool (free 
 4. **Public URL**: the connector only accepts public URLs, not local files. Upload to the
    release `reels-assets` of the portfolio repo:
    ```bash
-   gh release upload reels-assets proyectos/<name>/renders/<name>_vN.mp4 --repo diegoastein/portfolio
+   gh release upload reels-assets proyectos/<name>/renders/<name>_vN.mp4 --repo dastudio-dev/portfolio
    ```
    First time: `gh release create reels-assets --prerelease ...`. The repo currently resolves to
    `dastudio-dev/portfolio`, so use the URL that `gh release view reels-assets --json assets` returns.
@@ -55,8 +63,8 @@ Ootto (its subscription is not needed): only Claude, GitHub and Metricool (free 
   temporary host. Check first that nothing scheduled for the next days still points to a release URL that
   Metricool has not copied (`getScheduledPosts` shows `static.metricool.com` URLs once copied).
   ```bash
-  gh release view reels-assets --repo diegoastein/portfolio --json assets --jq '.assets[].name'   # look first
-  gh release delete-asset reels-assets <file.mp4> --repo diegoastein/portfolio -y                  # one by one
+  gh release view reels-assets --repo dastudio-dev/portfolio --json assets --jq '.assets[].name'   # look first
+  gh release delete-asset reels-assets <file.mp4> --repo dastudio-dev/portfolio -y                  # one by one
   ```
   Deleting is irreversible: list the assets to Diego and get his OK in that session before removing.
 - **Google Drive (`reels dastudio`): only APPROVED versions stay, and they are never deleted.** When a

@@ -259,6 +259,91 @@ Del problema a la herramienta indicada.
 ¿Qué idea tenés en mente? Escribinos 👇""" + CTA + "#softwareamedida #desarrolloweb #pwa #ecommerce #landingpage #dastudio",
 )
 
+# --- Diciembre 2026: 10 reels de dolor/concepto (helper C() arma cada entrada) ---
+def C(slug, hero_q, hero_sub, tag, title, items, close, cap_head, cap_body, cap_end, tags):
+    CFG[slug] = dict(hero_q=hero_q, hero_sub=hero_sub, tag=tag, title=title, items=items, close=close,
+                     caption=cap_head + "\n\n" + cap_body + "\n\n" + cap_end + CTA + tags)
+
+C("planilla-no-alcanza", "¿Tu planilla *ya no *alcanza?", "Cuatro señales de que se quedó corta.", "PLANILLAS", "Se *quedó *corta si:",
+  ["Solo una persona sabe cómo usarla", "Hay versiones final, final2, final3", "Nadie sabe quién cambió qué", "Un error pasa y nadie lo ve"],
+  ["Una planilla", "*no es *un sistema."],
+  "¿Tu planilla ya no alcanza? 📊",
+  "Cuatro señales de que se quedó corta:\n1️⃣ Solo una persona sabe cómo usarla.\n2️⃣ Hay versiones final, final2, final3.\n3️⃣ Nadie sabe quién cambió qué.\n4️⃣ Un error pasa y nadie lo ve.",
+  "Si te pasa alguna, ese proceso se puede ordenar.\n\n¿Cuál te suena más? Contanos en los comentarios 👇",
+  "#softwareamedida #desarrolloweb #planillas #excel #sistemasdegestion #pymes #dastudio")
+
+C("preguntas-digitalizar", "4 preguntas *antes de *digitalizar", "Para saber si tu proceso se puede ordenar.", "PREGUNTAS", "¿Tu proceso *cumple?",
+  ["¿Se repite todos los días?", "¿Depende de una sola persona?", "¿Los datos están en varios lugares?", "¿Se pierde algo por el camino?"],
+  ["Si dijiste *que sí,", "*se puede *ordenar."],
+  "4 preguntas antes de digitalizar un proceso 🧠",
+  "1️⃣ ¿Se repite todos los días?\n2️⃣ ¿Depende de una sola persona?\n3️⃣ ¿Los datos están en varios lugares?\n4️⃣ ¿Se pierde algo por el camino?",
+  "Si respondiste que sí a alguna, tu proceso se puede ordenar.\n\n¿Cuál es el tuyo? Escribinos 👇",
+  "#softwareamedida #desarrolloweb #digitalizacion #procesos #pymes #transformaciondigital #dastudio")
+
+C("whatsapp-no-es-sistema", "WhatsApp *no es *un sistema", "Sirve para hablar, no para gestionar.", "WHATSAPP", "Lo que *se *pierde:",
+  ["Pedidos enterrados en el chat", "Datos en fotos y audios", "Nadie sabe qué quedó pendiente"],
+  ["El chat *habla.", "El sistema", "*ordena."],
+  "WhatsApp es genial para hablar. Para gestionar, no. 💬",
+  "Lo que se pierde cuando todo vive en el chat:\n📦 Pedidos enterrados entre mensajes.\n🎙️ Datos en fotos y audios.\n⏳ Nadie sabe qué quedó pendiente.",
+  "Un sistema a medida ordena el pedido, el dato y el pendiente, y WhatsApp queda para lo que sirve: conversar.\n\n¿Cuántos pedidos manejás por chat hoy? Contanos 👇",
+  "#softwareamedida #desarrolloweb #whatsapp #pymes #ecommerce #sistemasdegestion #dastudio")
+
+C("vencimientos-olvidados", "Que *avise *el *sistema", "Mejor que te avise el sistema.", "ALERTAS", "Que te *avise *solo:",
+  ["Services y revisiones técnicas", "Seguros y habilitaciones", "Contratos y renovaciones", "Controles y mantenimientos"],
+  ["Una *alerta", "*a tiempo", "evita *problemas."],
+  "Los vencimientos se olvidan. Las alertas, no. 🔔",
+  "Lo que conviene que te avise el sistema:\n🚛 Services y revisiones técnicas.\n📄 Seguros y habilitaciones.\n🖊️ Contratos y renovaciones.\n🔧 Controles y mantenimientos.",
+  "Por fecha, por horas de uso o por kilómetros: el aviso llega antes de que sea tarde.\n\n¿Qué vencimiento te dio dolor de cabeza? Contanos 👇",
+  "#softwareamedida #desarrolloweb #alertas #gestiondeflota #sistemasdegestion #pymes #dastudio")
+
+C("mismo-problema-otro-rubro", "Cambia *el rubro. *No el problema", "Lo vimos en sectores muy distintos.", "RUBROS", "Misma *base:",
+  ["Un hospital que ordena sus reportes", "Una constructora que controla costos", "Una guardia con dosis al instante", "Una tienda que vende online"],
+  ["Hoy, *otro rubro.", "Mañana, *el tuyo."],
+  "Cambia el rubro, no el problema 🔁",
+  "Casos distintos, la misma base: ordenar el proceso.\n🏥 Un hospital que ordena sus reportes.\n🏗️ Una constructora que controla costos.\n🚑 Una guardia con dosis al instante.\n🛒 Una tienda que vende online.",
+  "Sistemas de gestión, apps clínicas, e-commerce y sitios corporativos: lo que cambia es la herramienta.\n\n¿Cuál es tu rubro? Escribinos 👇",
+  "#softwareamedida #desarrolloweb #pymes #sistemasdegestion #ecommerce #saludDigital #dastudio")
+
+C("informes-solos", "Informes *que se *arman solos", "Con lo que ya cargaste.", "INFORMES", "Sin *armarlos *a mano:",
+  ["Totales por obra o por área", "Indicadores a la vista", "Presupuestado contra real", "PDF listo para compartir"],
+  ["Cargás *una vez.", "El informe *sale solo."],
+  "Informes que se arman solos 📈",
+  "Con lo que ya cargaste, el sistema te arma:\n📊 Totales por obra o por área.\n🎯 Indicadores a la vista.\n⚖️ Presupuestado contra real.\n🖨️ PDF listo para compartir.",
+  "Menos horas armando reportes, más tiempo para decidir.\n\n¿Qué informe armás todos los meses a mano? Contanos 👇",
+  "#softwareamedida #desarrolloweb #informes #indicadores #sistemasdegestion #pymes #dastudio")
+
+C("excel-o-sistema", "¿Excel *o sistema *a medida?", "Una guía honesta para decidir.", "ELEGIR", "Excel *alcanza *si:",
+  ["Lo usa una sola persona", "Son pocos datos", "No hay vencimientos ni alertas"],
+  ["Si no, *conviene *un sistema."],
+  "¿Excel o sistema a medida? Una guía honesta 🧭",
+  "Excel alcanza si:\n👤 Lo usa una sola persona.\n🔢 Son pocos datos.\n🔕 No hay vencimientos ni alertas.\n\nSi no es tu caso, conviene pensar en un sistema.",
+  "No siempre hace falta software a medida. Cuando hace falta, lo armamos según cómo trabajás.\n\n¿Dónde estás vos hoy? Contanos 👇",
+  "#softwareamedida #desarrolloweb #excel #planillas #sistemasdegestion #pymes #dastudio")
+
+C("errores-al-encargar", "3 errores *al encargar *un sistema", "Para evitarlos desde el principio.", "ERRORES", "Evitá *esto:",
+  ["Empezar por la pantalla, no por el proceso", "Querer todo de una vez", "No probarlo con quien lo usa"],
+  ["Primero", "*el proceso.", "Después, *código."],
+  "3 errores al encargar un sistema a medida ⚠️",
+  "1️⃣ Empezar por la pantalla y no por el proceso.\n2️⃣ Querer todo de una vez.\n3️⃣ No probarlo con quien lo usa todos los días.",
+  "Un buen sistema empieza escuchando cómo trabajás hoy.\n\n¿Querés ordenar un proceso? Escribinos 👇",
+  "#softwareamedida #desarrolloweb #consejos #procesos #pymes #transformaciondigital #dastudio")
+
+C("sin-internet-quien-lo-necesita", "¿Quién *necesita *una app *offline?", "Donde la señal no es segura.", "OFFLINE", "Sirve *para:",
+  ["Una guardia clínica", "Una obra en ruta", "Un depósito sin buena señal", "Un equipo que trabaja en la calle"],
+  ["Funciona *igual,", "*haya o no *señal."],
+  "¿Quién necesita una app que funcione sin internet? 📶",
+  "Se instala en el celular y sigue andando sin conexión:\n🚑 Una guardia clínica.\n🚧 Una obra en ruta.\n📦 Un depósito sin buena señal.\n🧑‍🔧 Un equipo que trabaja en la calle.",
+  "Lo que cargás se guarda y se sincroniza cuando vuelve la señal.\n\n¿Tu equipo trabaja sin conexión? Contanos 👇",
+  "#softwareamedida #desarrolloweb #pwa #appsoffline #saludDigital #sistemasdegestion #dastudio")
+
+C("antes-de-programar", "Primero *vemos *tu *proceso", "Así empieza un sistema a medida.", "MÉTODO", "Lo que *queremos *saber:",
+  ["¿Quién carga cada dato?", "¿En qué orden se hace hoy?", "¿Dónde se traba el proceso?"],
+  ["Primero", "*entendemos.", "Después *armamos."],
+  "Antes de programar, hacemos estas preguntas 🧩",
+  "1️⃣ ¿Quién carga cada dato?\n2️⃣ ¿En qué orden se hace hoy?\n3️⃣ ¿Dónde se traba el proceso?",
+  "Con eso armamos cada paso del sistema, a medida de tu operación.\n\n¿Querés contarnos cómo trabajás? Escribinos 👇",
+  "#softwareamedida #desarrolloweb #procesos #sistemasdegestion #pymes #dastudio")
+
 if __name__ == "__main__":
     for slug in (sys.argv[1:] or list(CFG)):
         build(slug, CFG[slug])
