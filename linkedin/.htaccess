@@ -1,0 +1,5 @@
+# Archivos de posts de LinkedIn (PDF e imágenes) que Buffer descarga al publicar.
+# Públicos, pero sin indexar en buscadores.
+<IfModule mod_headers.c>
+  Header set X-Robots-Tag "noindex, nofollow"
+</IfModule>

@@ -66,6 +66,12 @@ La carpeta `herramientas/` guarda utilidades de trabajo que **no son parte del s
 
 ---
 
+## 7. Archivos de LinkedIn (`linkedin/`)
+
+`linkedin/` guarda los PDF e imágenes de los posts de LinkedIn, públicos en `https://dastudio.com.ar/linkedin/...` porque Buffer los descarga al publicar. **No es parte del sitio**: no enlazarla desde las páginas. Lleva un `.htaccess` con `noindex`. Se completa desde el proyecto `~/linkedin-unificado` con `scripts/publicar-media.sh`; no editar a mano ni borrar archivos de posts ya programados.
+
+---
+
 ## Qué vive fuera de este repositorio
 
 La captación de clientes no está en el código; no buscarla acá:
